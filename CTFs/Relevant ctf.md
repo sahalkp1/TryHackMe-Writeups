@@ -189,7 +189,6 @@ I notice something familiar  from the list
 ```
 
 i goto that sharename 
-``
 ![smblist](https://github.com/user-attachments/assets/634d91e6-7619-4bc1-a136-64db4f082bc7)
 
 
@@ -213,12 +212,7 @@ i try to use these credential to login
 
 but that didnt worked 
 
-its a trap
-
-The credentials are not the real way its jst used as to distract 
-
-
-
+I did not use these credentials in the access path described below.
 
 Then i goto the website and  Run
 ```
@@ -313,8 +307,8 @@ C:\Users\Administrator\Desktop\root.txt
 ---
 ### Root Cause / Explanation
 
-- The box is fundamentally exploitable because an unpatched Windows SMB service (vulnerable to EternalBlue-style RCE) and exposed SMB shares allowed initial footholds. In this room the attacker can enumerate SMB, access a writable/shareable resource that reveals credentials or payloads, and then leverage remote code execution against the SMB service to gain a shell.
-- Post-exploit, privilege escalation is enabled by excessive privileges (SeImpersonatePrivilege / service misconfiguration) which permit token impersonation techniques (e.g., PrintSpoofer style abuse) to escalate to SYSTEM. In short: (1) reachable, unpatched network service; (2) sensitive data/credentials exposed on shares; (3) overly-permissive privileges on accounts/services — together these create the full attack chain.
+- The access path described here uses the writable `nt4wrksv` SMB share, whose contents are also accessible through IIS. The write-up does not demonstrate an EternalBlue vulnerability or use the decoded credentials, so neither should be described as a confirmed cause.
+- The privilege-escalation section attributes the move to SYSTEM to `SeImpersonatePrivilege` and PrintSpoofer. Keep this explanation only if that privilege was confirmed in the shell; the current steps do not show that verification.
 
 ----
 
