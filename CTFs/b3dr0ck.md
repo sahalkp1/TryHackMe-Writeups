@@ -1,9 +1,13 @@
 # TryHackMe: B3dr0ck — Write-Up
 
 **Author:** sahal 
+
 **Target:** `10.201.69.205`  
-**Room:** [B3dr0ck]( https://tryhackme.com/room/b3dr0ck)
+
+**Room:** [B3dr0ck]( https://tryhackme.com/room/b3dr0ck) .
+
 **Category:** Linux, enumeration, TLS/client certificates, privilege escalation  
+
 **Scope:** Authorized TryHackMe lab environment only  
 
 > **Redaction note:** Sensitive tails are replaced with `****` in this copy. The Base32/Base64 artifacts are truncated the same way because they decode back to the masked flag.
