@@ -10,6 +10,7 @@ A collection of cybersecurity lab writeups and command references for hands-on l
 
 | Writeup | Room | Difficulty | Main Topics |
 | --- | --- | --- | --- |
+| [B3dr0ck](CTFs/b3dr0ck.md) | [TryHackMe — B3dr0ck](https://tryhackme.com/room/b3dr0ck) | Not specified | Linux enumeration, TLS/client certificates, privileged file reads, encoding |
 | [Relevant](CTFs/Relevant%20ctf.md) | [TryHackMe — Relevant](https://tryhackme.com/room/relevant) | Medium | Windows enumeration, SMB, web exploitation, reverse shells, privilege escalation |
 
 ### Cheat Sheets
